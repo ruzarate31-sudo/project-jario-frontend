@@ -16,11 +16,12 @@ function Main() {
         <div className="main__content">
           <p className="main__eyebrow">Spanish with Colombian flavor</p>
           <h1 className="main__heading" id="main-heading">
-            Learn Spanish with confidence.
+            Online Spanish Classes, Made Personal.
           </h1>
           <p className="main__description">
-            Practical, personalized online Spanish lessons with Colombian
-            warmth.
+            Learn Spanish online through private Spanish lessons and conversation
+            practice tailored to your goals. Explore Latin American culture with
+            a Colombian teacher and build confidence for real-life conversations.
           </p>
 
           <div className="main__actions">

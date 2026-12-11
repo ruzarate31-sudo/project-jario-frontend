@@ -30,17 +30,28 @@ function TrialBooking() {
         <p className="trial-booking__timezone-notice" role="note">
           <span aria-hidden="true">🕒</span>
           <span>
-            Before booking, check that the selected time zone matches your
-            location.
+            Choose a time that works for you. Google Calendar will show the
+            available appointments and confirm your booking.
           </span>
         </p>
-        <iframe
-          className="trial-booking__iframe"
-          src="https://calendly.com/ruzarate31/30min"
-          title="Calendly scheduler for a free JARIO Spanish class"
-          loading="lazy"
-          referrerPolicy="strict-origin-when-cross-origin"
-        ></iframe>
+        <div className="trial-booking__google-calendar">
+          <span className="trial-booking__calendar-icon" aria-hidden="true">
+            📅
+          </span>
+          <h3>Choose your free trial time</h3>
+          <p>
+            View available times and book your class through our Google
+            Calendar appointment page.
+          </p>
+          <a
+            className="trial-booking__calendar-link"
+            href="https://calendar.app.google/kCGCX1C6oXCZcd7X7"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View available times <span aria-hidden="true">↗</span>
+          </a>
+        </div>
       </div>
     </section>
   );

@@ -22,8 +22,10 @@ function About() {
         </h2>
         <p className="about__description">
           Spanish Academy JARIO is an online school focused on natural
-          communication for real life. We tailor every lesson to your goals,
-          experience and schedule—without boring memorization.
+          communication for real life. Our personalized Spanish lessons are
+          adapted to your goals, experience, and schedule, with a special focus
+          on helping you learn Latin American Spanish, especially Colombian
+          Spanish, without boring memorization.
         </p>
 
         <ul className="about__benefits">
@@ -34,8 +36,8 @@ function About() {
           </li>
           <li className="about__benefit">
             <span className="about__benefit-icon" aria-hidden="true">🤝</span>
-            <h3>Personal support</h3>
-            <p>A welcoming space to learn, ask and make mistakes.</p>
+            <h3>Personalized private Spanish lessons</h3>
+            <p>One-on-one guidance in a welcoming space to learn, ask, and make mistakes.</p>
           </li>
           <li className="about__benefit">
             <span className="about__benefit-icon" aria-hidden="true">⏰</span>
@@ -44,8 +46,8 @@ function About() {
           </li>
           <li className="about__benefit">
             <span className="about__benefit-icon" aria-hidden="true">🌱</span>
-            <h3>Every level is welcome</h3>
-            <p>From absolute beginner to confident speaker.</p>
+            <h3>Spanish classes for adults at every level</h3>
+            <p>Start as a beginner or build on what you already know.</p>
           </li>
         </ul>
       </div>

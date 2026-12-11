@@ -6,10 +6,10 @@ function Classes() {
     <section className="classes" aria-labelledby="classes-heading">
       <p className="classes__eyebrow">Find your way to learn</p>
       <h2 className="classes__heading" id="classes-heading">
-        Classes for your goals and your world
+        Personalized Spanish classes for your goals
       </h2>
       <p className="classes__description">
-        Choose the learning format that fits your pace, interests, and routine.
+        Choose online Spanish lessons that fit your level, interests, and routine—from private tutoring to conversation practice.
       </p>
 
       <figure className="classes__visual">
@@ -28,9 +28,9 @@ function Classes() {
             <span className="class-card__icon" aria-hidden="true">
               👩‍🏫
             </span>
-            <h3 className="class-card__heading">One-to-one Spanish</h3>
+            <h3 className="class-card__heading">Private Spanish lessons online</h3>
             <p className="class-card__description">
-              Focused lessons built around your pace, interests, and goals.
+              One-on-one Spanish lessons built around your pace, interests, and goals.
             </p>
             <a className="class-card__link" href="#booking">
               Book free trial <span aria-hidden="true">→</span>
@@ -58,9 +58,9 @@ function Classes() {
             <span className="class-card__icon" aria-hidden="true">
               💬
             </span>
-            <h3 className="class-card__heading">Conversation practice</h3>
+            <h3 className="class-card__heading">Conversational Spanish classes</h3>
             <p className="class-card__description">
-              Relaxed, guided conversation to help your Spanish flow.
+              Guided Spanish speaking practice to help you sound more natural and confident.
             </p>
             <a className="class-card__link" href="#booking">
               Book free trial <span aria-hidden="true">→</span>
