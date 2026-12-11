@@ -45,7 +45,7 @@ function TrialBooking() {
           </p>
           <a
             className="trial-booking__calendar-link"
-            href="https://calendar.app.google/kCGCX1C6oXCZcd7X7"
+            href="https://calendar.app.google/tGsK3DwvraHpHDjHA"
             target="_blank"
             rel="noopener noreferrer"
           >
